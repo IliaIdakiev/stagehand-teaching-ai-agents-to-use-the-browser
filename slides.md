@@ -1208,7 +1208,7 @@ style: "background-image: url('/pptx_media/image25.jpeg') !important; background
 **Performance & flexibility** - optimized for production workloads
 
 - 💰 **Cost Optimized** - LLM & action caching, 80-90% token reduction
-- 🧠 **Multi-Model Support** - OpenAI, Anthropic, and more
+- 🧠 **Multi-Model Support** - OpenAI, Anthropic, and more; configure different models per operation (act, extract, observe)
 - ⚡ **Flexible Runtime** - Local or Browserbase Cloud
 
 ✨ **Enterprise-ready** performance without the enterprise complexity
