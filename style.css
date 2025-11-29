@@ -1,0 +1,31 @@
+/* Ensure backgrounds are visible */
+html, body, #slideshow, .slidev-page {
+  background-color: transparent !important;
+}
+
+/* Remove theme overlays that block backgrounds */
+.slidev-page::before,
+.slidev-page::after,
+#slideshow::before,
+#slideshow::after {
+  display: none !important;
+}
+
+/* Add a dark overlay for better text readability */
+.slidev-layout::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Ensure all content is above the overlay */
+.slidev-layout > * {
+  position: relative;
+  z-index: 1;
+}

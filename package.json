@@ -1,0 +1,25 @@
+{
+  "name": "autonomous-web-agents-with-stagehand",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export",
+    "example:test": "npx tsx snippets/automated_testing.ts",
+    "example:monitor": "npx tsx snippets/competitor_monitoring.ts",
+    "example:2048": "npx tsx 2048-bot.ts"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "^3.0.4",
+    "@slidev/cli": "^52.2.4",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "dotenv": "^17.2.3",
+    "vue": "^3.5.21",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  }
+}
